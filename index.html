@@ -1,0 +1,37 @@
+
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khushwant Love Mehak</title>
+<style>
+body{font-family:Arial, sans-serif;text-align:center;background:#ffe6f0;margin:0}
+.page{display:none;padding-top:100px}
+.active{display:block}
+button{padding:15px 25px;font-size:20px;margin:10px;border:none;border-radius:10px;background:#ff4d88;color:white}
+h1{color:#ff0066}
+img{width:250px;margin:10px;border-radius:15px}
+</style
+</head>
+<body><!-- Page 1 --><div id="page1" class="page active">
+<h1>Khushwant ❤️ Mehak</h1>
+<h2>Do You Love Me?</h2>
+<button onclick="nextPage(2)">Yes</button>
+<button onclick="alert('Think again 😜')">No</button>
+</div><!-- Page 2 --><div id="page2" class="page">
+<h1>Will You Marry Me? 💍</h1>
+<button onclick="nextPage(3)">Yes</button>
+<button onclick="alert('No option disabled 😁')">No</button>
+</div><!-- Page 3 --><div id="page3" class="page">
+<h1>Our Memories ❤️</h1>
+<p>Replace these images with your real pictures</p>
+<img src="https://via.placeholder.com/250">
+<img src="https://via.placeholder.com/250">
+<img src="https://via.placeholder.com/250">
+</div><script>
+function nextPage(page){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById('page'+page).classList.add('active');
+}
+</script></body>
+</html>
